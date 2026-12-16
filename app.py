@@ -20,7 +20,9 @@ def xem_hang_doi():
     return tong_trang
 
 def in_tiep():
-    pass
+    global giay_con
+    if not hang_doi or giay_con < hang_doi["so_trang"]:
+        return -1
 
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
